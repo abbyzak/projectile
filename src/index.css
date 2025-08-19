@@ -1,0 +1,108 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 216 25% 97%;
+    --foreground: 0 0% 7%;
+    --card: 216 25% 97%;
+    --card-foreground: 0 0% 7%;
+    --popover: 216 25% 97%;
+    --popover-foreground: 0 0% 7%;
+    --primary: 230 65% 11%;
+    --primary-foreground: 216 25% 97%;
+    --secondary: 258 59% 54%;
+    --secondary-foreground: 216 25% 97%;
+    --muted: 230 20% 20%;
+    --muted-foreground: 0 0% 45%;
+    --accent: 45 100% 67%;
+    --accent-foreground: 230 65% 11%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 230 20% 85%;
+    --input: 230 20% 85%;
+    --ring: 258 59% 54%;
+    --radius: 0.75rem;
+  }
+
+  .dark {
+    --background: 230 65% 11%;
+    --foreground: 216 25% 97%;
+    --card: 230 65% 11%;
+    --card-foreground: 216 25% 97%;
+    --popover: 230 65% 11%;
+    --popover-foreground: 216 25% 97%;
+    --primary: 216 25% 97%;
+    --primary-foreground: 230 65% 11%;
+    --secondary: 258 59% 54%;
+    --secondary-foreground: 216 25% 97%;
+    --muted: 230 20% 20%;
+    --muted-foreground: 0 0% 65%;
+    --accent: 45 100% 67%;
+    --accent-foreground: 230 65% 11%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 230 20% 20%;
+    --input: 230 20% 20%;
+    --ring: 258 59% 54%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  
+  /* 3D Transform utilities */
+  .transform-gpu {
+    transform: translate3d(0, 0, 0);
+    backface-visibility: hidden;
+    perspective: 1000px;
+  }
+  
+  .perspective-1000 {
+    perspective: 1000px;
+  }
+  
+  .perspective-1200 {
+    perspective: 1200px;
+  }
+  
+  .preserve-3d {
+    transform-style: preserve-3d;
+  }
+  
+  /* Custom 3D shadow effects */
+  .shadow-3xl {
+    box-shadow: 0 35px 60px -12px rgba(0, 0, 0, 0.25), 0 25px 25px -5px rgba(0, 0, 0, 0.1);
+  }
+  
+  /* 3D hover effects */
+  .hover\:translate-z-2:hover {
+    transform: translateZ(8px);
+  }
+  
+  .hover\:translate-z-4:hover {
+    transform: translateZ(16px);
+  }
+  
+  .hover\:rotateY-3:hover {
+    transform: rotateY(-3deg);
+  }
+  
+  .hover\:rotateY-5:hover {
+    transform: rotateY(-5deg);
+  }
+  
+  .hover\:rotateX-3:hover {
+    transform: rotateX(-3deg);
+  }
+  
+  .hover\:z-10:hover {
+    z-index: 10;
+  }
+}
